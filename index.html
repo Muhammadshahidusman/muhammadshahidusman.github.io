@@ -116,7 +116,7 @@
         <dl class="glance-grid">
           <div><dt>Current role</dt><dd>GIS Analyst, Invobyte<span>Since May 2026</span></dd></div>
           <div><dt>Experience</dt><dd><strong>2+ yrs</strong><span>GIS &amp; remote sensing</span></dd></div>
-          <div><dt>Portfolio</dt><dd><strong>10</strong><span>Public projects with code</span></dd></div>
+          <div><dt>Portfolio</dt><dd><strong>11</strong><span>Public projects with code</span></dd></div>
           <div><dt>Web GIS</dt><dd><strong>20+</strong><span>Interactive maps deployed</span></dd></div>
           <div><dt>Education</dt><dd>BS Remote Sensing &amp; GIS, 2024<span>MS Data Science, expected 2027</span></dd></div>
           <div><dt>Core stack</dt><dd>Python, PyTorch, Earth Engine, PostGIS, ArcGIS Pro</dd></div>
@@ -164,7 +164,7 @@
               <li>The factors behind the risk, ranked</li>
               <li>A plain note on accuracy and limits</li>
             </ul>
-            <p class="offer-proof">Examples: <a href="#pub-makkah">Makkah flood paper</a> · <a href="#moreCards">Riyadh heat island</a></p>
+            <p class="offer-proof">Examples: <a href="#p-flashflood">Makkah flash floods</a> · <a href="#moreCards">Riyadh heat island</a></p>
           </article>
           <article class="offer reveal">
             <h3>Planning &amp; suitability analysis</h3>
@@ -239,6 +239,28 @@
                 <a class="btn btn-primary btn-sm" href="https://muhammadshahidusman.github.io/Desert_Fodder_Water_Ledger/" target="_blank" rel="noopener">Dashboard ↗</a>
                 <a class="btn btn-ghost btn-sm" href="https://github.com/Muhammadshahidusman/Desert_Fodder_Water_Ledger/blob/main/docs/writeup.md" target="_blank" rel="noopener">Write-up</a>
                 <a class="btn btn-ghost btn-sm" href="https://github.com/Muhammadshahidusman/Desert_Fodder_Water_Ledger" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="proj proj-lead reveal" id="p-flashflood">
+            <a class="proj-media" href="https://doi.org/10.3389/fenvs.2026.2027117" target="_blank" rel="noopener">
+              <img src="assets/img/makkah-ffsi-classes.webp" width="900" height="993" loading="lazy" alt="Flash flood susceptibility classes for three urban wadi sub-basins of Makkah (Wadi Al-Sharaya, Wadi Ibrahim and Wadi Al-Selouly), from very low in green to very high in red, with slopes over 15 degrees in grey">
+            </a>
+            <div class="proj-body">
+              <ul class="role-tags" aria-label="Roles"><li>Machine learning</li><li>Remote sensing</li><li>GIS analysis</li></ul>
+              <h3>Flash Flood Susceptibility: Urban Wadis of Makkah</h3>
+              <p>A Sentinel-1 flood inventory of five events (2018 to 2025) trains Random Forest, XGBoost, LightGBM, CatBoost and a stacking ensemble on ten conditioning factors and ten neighbourhood features, explained with SHAP. Published in <em>Frontiers in Environmental Science</em>, December 2026.</p>
+              <ul class="metrics">
+                <li><strong>0.768</strong><span>AUC with 2 km spatial blocks (0.951 with random folds)</span></li>
+                <li><strong>45.3%</strong><span>of flood points in the top fifth of the map, against 15.6% of non-flood points</span></li>
+                <li><strong>0.61</strong><span>mean AUC when each flood event is held out</span></li>
+              </ul>
+              <p class="note">The map ranks places by how much they resemble past radar detections, so its skill for future floods is limited, and flood depths need hydraulic modelling. NDVI, rainfall, population density and stream power index carry 67.6% of SHAP importance. Map: Fig. 17 of the paper (CC BY 4.0).</p>
+              <ul class="tags"><li>Sentinel-1</li><li>FABDEM</li><li>CatBoost</li><li>SHAP</li><li>Earth Engine</li><li>scikit-learn</li></ul>
+              <div class="links">
+                <a class="btn btn-primary btn-sm" href="https://doi.org/10.3389/fenvs.2026.2027117" target="_blank" rel="noopener">Paper ↗</a>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/Muhammadshahidusman/FFSM_Project" target="_blank" rel="noopener">Code and data</a>
               </div>
             </div>
           </article>
