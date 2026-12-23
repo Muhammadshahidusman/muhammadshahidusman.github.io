@@ -58,7 +58,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="assets/img/portrait-cutout.webp">
-  <link rel="stylesheet" href="style.css?v=13">
+  <link rel="stylesheet" href="style.css?v=14">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -72,7 +72,6 @@
       <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span></button>
       <nav id="navMenu" aria-label="Main">
         <a href="#services">Services</a>
-        <a href="#expertise">Expertise</a>
         <a href="#work">Projects</a>
         <a href="#maps">Maps</a>
         <a href="#experience">Experience</a>
@@ -92,22 +91,18 @@
       <div class="hero-contours" aria-hidden="true"></div>
       <div class="wrap hero-inner">
         <div class="hero-text">
-          <p class="available"><span aria-hidden="true"></span>Open to roles and freelance work · Lahore</p>
+          <p class="hero-meta">Lahore, Pakistan · open to full-time roles and freelance work</p>
           <div class="hero-id">
             <p class="hero-name">Muhammad Shahid Usman</p>
             <p class="hero-role">GeoAI Engineer · Remote Sensing &amp; GIS Developer · Data Scientist</p>
           </div>
-          <h1>I build <em>GeoAI</em> models and GIS tools from satellite data.</h1>
+          <h1>I build GeoAI models and GIS tools from satellite data.</h1>
           <p class="lede">Remote sensing, deep learning and web GIS in one workflow: Earth Engine pipelines for Sentinel-1 radar and Sentinel-2, PyTorch models checked with spatial cross-validation, and PostGIS-backed apps that planners and governments use.</p>
-          <ul class="hero-roles" aria-label="Roles">
-            <li>GeoAI</li><li>Remote Sensing</li><li>GIS Development</li><li>GIS Analysis</li><li>Data Science</li><li>Machine Learning</li>
-          </ul>
           <div class="cta">
             <a class="btn btn-hot" href="#work">View projects</a>
             <a class="btn btn-light" href="mailto:Shahidusmaninfo@gmail.com">Email me</a>
-            <a class="btn btn-ghost" href="https://www.linkedin.com/in/shahidusmaninfo/" target="_blank" rel="noopener">LinkedIn ↗</a>
-            <a class="btn btn-ghost" href="https://github.com/Muhammadshahidusman" target="_blank" rel="noopener">GitHub ↗</a>
           </div>
+          <p class="hero-links"><a href="https://www.linkedin.com/in/shahidusmaninfo/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/Muhammadshahidusman" target="_blank" rel="noopener">GitHub</a> · <a href="https://scholar.google.com/citations?user=73pGPBgAAAAJ" target="_blank" rel="noopener">Google Scholar</a></p>
         </div>
         <div class="hero-figure">
           <img src="assets/img/portrait-cutout.webp" width="820" height="921" alt="Portrait of Muhammad Shahid Usman" fetchpriority="high">
@@ -121,7 +116,7 @@
         <dl class="glance-grid">
           <div><dt>Current role</dt><dd>GIS Analyst, Invobyte<span>Since May 2026</span></dd></div>
           <div><dt>Experience</dt><dd><strong>2+ yrs</strong><span>GIS &amp; remote sensing</span></dd></div>
-          <div><dt>Portfolio</dt><dd><strong>9</strong><span>Public projects with code</span></dd></div>
+          <div><dt>Portfolio</dt><dd><strong>10</strong><span>Public projects with code</span></dd></div>
           <div><dt>Web GIS</dt><dd><strong>20+</strong><span>Interactive maps deployed</span></dd></div>
           <div><dt>Education</dt><dd>BS Remote Sensing &amp; GIS, 2024<span>MS Data Science, expected 2027</span></dd></div>
           <div><dt>Core stack</dt><dd>Python, PyTorch, Earth Engine, PostGIS, ArcGIS Pro</dd></div>
@@ -134,13 +129,11 @@
     <section id="services" class="section section-alt">
       <div class="wrap">
         <div class="section-head">
-          <p class="kicker">Freelance services</p>
-          <h2>Have a location and a question? I'll map the answer.</h2>
-          <p>For consultancies, planners, NGOs and researchers who need satellite data turned into something they can act on.</p>
+          <h2>Freelance work</h2>
+          <p>For consultancies, planners, NGOs and researchers. Each service links to a project that shows it.</p>
         </div>
         <div class="offers">
           <article class="offer reveal">
-            <div class="offer-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l2.8 2.8M16.2 16.2L19 19M5 19l2.8-2.8M16.2 7.8L19 5"/></svg></div>
             <h3>GeoAI &amp; deep learning models</h3>
             <p>Models that find buildings, land cover and other features in satellite or aerial images, over areas too large to digitise by hand.</p>
             <p class="offer-label">What you get</p>
@@ -149,10 +142,9 @@
               <li>Predictions as ready-to-use GIS layers</li>
               <li>Test accuracy, with examples of where it fails</li>
             </ul>
-            <p class="offer-proof">See it: <a href="#p-parcelwatch">ParcelWatch</a> · <a href="#p-eurosat">EuroSAT to Lahore</a></p>
+            <p class="offer-proof">Examples: <a href="#p-parcelwatch">ParcelWatch</a> · <a href="#p-eurosat">EuroSAT to Lahore</a></p>
           </article>
           <article class="offer reveal">
-            <div class="offer-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="12" height="12" rx="2"/><path d="M9 19v0a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2v0"/><path d="M6 11l2.5-3 2 2 1.5-2"/></svg></div>
             <h3>Satellite change detection</h3>
             <p>What was built, cleared or lost between two dates. Useful for encroachment, urban growth, land cover and compliance checks.</p>
             <p class="offer-label">What you get</p>
@@ -161,10 +153,9 @@
               <li>A list of changed sites with coordinates and dates</li>
               <li>Area of change by land-cover class</li>
             </ul>
-            <p class="offer-proof">See it: <a href="#p-kinara">Kinara</a> · <a href="#map-mansehra">Mansehra, 2003 to 2023</a></p>
+            <p class="offer-proof">Examples: <a href="#p-kinara">Kinara</a> · <a href="#map-mansehra">Mansehra, 2003 to 2023</a></p>
           </article>
           <article class="offer reveal">
-            <div class="offer-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4.5M12 17.2v.1"/></svg></div>
             <h3>Hazard &amp; climate risk mapping</h3>
             <p>Where floods, extreme heat, landslides or soil erosion hit hardest, and what drives them, for a city, district or river basin.</p>
             <p class="offer-label">What you get</p>
@@ -173,10 +164,9 @@
               <li>The factors behind the risk, ranked</li>
               <li>A plain note on accuracy and limits</li>
             </ul>
-            <p class="offer-proof">See it: <a href="#pub-makkah">Makkah flood paper</a> · <a href="#moreCards">Riyadh heat island</a></p>
+            <p class="offer-proof">Examples: <a href="#pub-makkah">Makkah flood paper</a> · <a href="#moreCards">Riyadh heat island</a></p>
           </article>
           <article class="offer reveal">
-            <div class="offer-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg></div>
             <h3>Planning &amp; suitability analysis</h3>
             <p>Where to build, protect or invest. Land-use, site selection and master plan mapping for planners and development projects.</p>
             <p class="offer-label">What you get</p>
@@ -185,10 +175,9 @@
               <li>Land-use maps and area statistics</li>
               <li>Report-ready layouts in your format</li>
             </ul>
-            <p class="offer-proof">See it: <a href="#clients">Master plans</a> · <a href="#moreCards">Groundwater zones</a></p>
+            <p class="offer-proof">Examples: <a href="#clients">Master plans</a> · <a href="#moreCards">Groundwater zones</a></p>
           </article>
           <article class="offer reveal">
-            <div class="offer-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/><path d="M6 14l3-4 3 3 4-5 2 3"/></svg></div>
             <h3>Web maps &amp; dashboards</h3>
             <p>Your spatial data in a browser, so a manager or field team can use it without GIS software.</p>
             <p class="offer-label">What you get</p>
@@ -197,10 +186,9 @@
               <li>PostGIS database and API when the data needs one</li>
               <li>Source code and a handover guide</li>
             </ul>
-            <p class="offer-proof">See it: <a href="https://muhammadshahidusman.github.io/kinara/" target="_blank" rel="noopener">Kinara live demo ↗</a> · <a href="#clients">PICIIP SDSS</a></p>
+            <p class="offer-proof">Examples: <a href="https://muhammadshahidusman.github.io/kinara/" target="_blank" rel="noopener">Kinara live demo ↗</a> · <a href="#clients">PICIIP SDSS</a></p>
           </article>
           <article class="offer reveal">
-            <div class="offer-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div>
             <h3>GIS data &amp; automation</h3>
             <p>Messy files turned into a clean spatial database, and repeat map work turned into a script that runs itself.</p>
             <p class="offer-label">What you get</p>
@@ -209,7 +197,7 @@
               <li>Python scripts for your repeat tasks</li>
               <li>Quality checks and short instructions</li>
             </ul>
-            <p class="offer-proof">See it: <a href="#experience">Work at Sheher Saaz</a> · <a href="#moreCards">Poverty Lens pipeline</a></p>
+            <p class="offer-proof">Examples: <a href="#experience">Work at Sheher Saaz</a> · <a href="#moreCards">Poverty Lens pipeline</a></p>
           </article>
         </div>
         <div class="offer-cta reveal">
@@ -222,64 +210,39 @@
       </div>
     </section>
 
-    <!-- EXPERTISE -->
-    <section id="expertise" class="section section-dark">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="kicker">Expertise</p>
-          <h2>Five roles, one geospatial workflow</h2>
-          <p>Each role below links to work you can open, run and check.</p>
-        </div>
-        <div class="expertise">
-          <article class="service reveal">
-            <div class="s-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l2.8 2.8M16.2 16.2L19 19M5 19l2.8-2.8M16.2 7.8L19 5"/></svg></div>
-            <h3>GeoAI &amp; deep learning</h3>
-            <p>Object detection, segmentation and scene classification on satellite and aerial imagery, explained with Grad-CAM and checked against blind samples.</p>
-            <ul class="tools"><li>PyTorch</li><li>Mask R-CNN</li><li>ResNet50</li><li>Grad-CAM</li><li>ONNX</li></ul>
-            <p class="proof">Proof: <a href="#p-parcelwatch">ParcelWatch</a> · <a href="#p-eurosat">EuroSAT to Lahore</a></p>
-          </article>
-          <article class="service reveal">
-            <div class="s-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l5-5"/><rect x="9" y="6" width="9" height="9" rx="1.5" transform="rotate(45 13.5 10.5)"/><path d="M3 9a6 6 0 0 1 6-6M3 13a10 10 0 0 1 10-10"/></svg></div>
-            <h3>Remote sensing</h3>
-            <p>Optical and radar pipelines in Earth Engine: Sentinel-1 SAR change detection, Sentinel-2 and Landsat time series, spectral indices and land surface temperature.</p>
-            <ul class="tools"><li>Earth Engine</li><li>Sentinel-1 SAR</li><li>Sentinel-2</li><li>Landsat</li><li>NAIP</li></ul>
-            <p class="proof">Proof: <a href="#p-kinara">Kinara</a> · <a href="#moreCards">Riyadh heat island</a></p>
-          </article>
-          <article class="service reveal">
-            <div class="s-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/><path d="M6 14l3-4 3 3 4-5 2 3"/></svg></div>
-            <h3>GIS development</h3>
-            <p>Web GIS and spatial decision support systems, from the PostGIS database through the API to the map interface.</p>
-            <ul class="tools"><li>PostGIS</li><li>FastAPI</li><li>GeoDjango</li><li>GeoServer</li><li>React</li><li>MapLibre</li></ul>
-            <p class="proof">Proof: <a href="#p-kinara">Kinara web app</a> · <a href="#clients">PICIIP SDSS for ADB</a></p>
-          </article>
-          <article class="service reveal">
-            <div class="s-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg></div>
-            <h3>GIS analysis</h3>
-            <p>Land-use, hazard and suitability analysis for master plans and government programmes, with maps decision-makers can read.</p>
-            <ul class="tools"><li>ArcGIS Pro</li><li>QGIS</li><li>AHP / MCDM</li><li>Getis-Ord Gi*</li><li>H3</li></ul>
-            <p class="proof">Proof: <a href="#clients">Master plans &amp; hazard mapping</a> · <a href="#moreCards">Groundwater AHP</a></p>
-          </article>
-          <article class="service reveal">
-            <div class="s-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/><circle cx="7" cy="15" r="1"/><circle cx="11" cy="10" r="1"/><circle cx="14" cy="13" r="1"/><circle cx="19" cy="6" r="1"/></svg></div>
-            <h3>Data science &amp; machine learning</h3>
-            <p>Ensembles and explainable models with honest validation: spatial block cross-validation, SHAP, and applied LLM tools with retrieval.</p>
-            <ul class="tools"><li>scikit-learn</li><li>XGBoost</li><li>LightGBM</li><li>SHAP</li><li>SQL</li><li>RAG</li></ul>
-            <p class="proof">Proof: <a href="#moreCards">Poverty Lens pipeline</a> · <a href="#moreCards">RAG chatbot</a></p>
-          </article>
-        </div>
-      </div>
-    </section>
 
     <!-- PROJECTS -->
     <section id="work" class="section">
       <div class="wrap">
         <div class="section-head">
-          <p class="kicker">Projects</p>
           <h2>Selected work, with code and numbers</h2>
           <p>Every project links to its code on GitHub, and every figure comes from that project's own data and results, limits included.</p>
         </div>
 
         <div class="projects">
+          <article class="proj proj-lead reveal" id="p-dfwl">
+            <a class="proj-media" href="https://muhammadshahidusman.github.io/Desert_Fodder_Water_Ledger/" target="_blank" rel="noopener">
+              <img src="assets/img/dfwl-dashboard.webp" width="720" height="1209" loading="lazy" alt="Desert Fodder Water Ledger dashboard: 2,484 million m3 of estimated irrigation water in four Saudi regions in 2026, down 39.1% from 2017; a stacked column chart of water by crop class from 2017 to 2026, mostly perennial fodder; and a line of total water with its irrigation-efficiency range">
+            </a>
+            <div class="proj-body">
+              <ul class="role-tags" aria-label="Roles"><li>GeoAI</li><li>Remote sensing</li><li>Data science</li></ul>
+              <h3>Desert Fodder Water Ledger: Saudi Pivots and Groundwater</h3>
+              <p>Saudi Arabia bans perennial fodder on the sedimentary shelf from November 2026. This pipeline finds center pivots on HLS imagery, classifies each field-year as perennial fodder, seasonal crop or fallow, and turns ET into a water ledger for Al Jawf, Tabuk, Hail and Wadi Ad-Dawasir, 2017 to 2026. The models are trained in Arizona and California, where CDL and OpenET give ground truth, then transferred.</p>
+              <ul class="metrics">
+                <li><strong>0.869</strong><span>crop macro F1 on a California county held out of training</span></li>
+                <li><strong>2,484</strong><span>million m³ of irrigation water in 2026, down 39.1% from 2017</span></li>
+                <li><strong>0.30</strong><span>pivot F1 in Arizona (target was 0.90)</span></li>
+              </ul>
+              <p class="note">Saudi Arabia has no field-level ground truth, so Saudi results are agreement checks, such as 0.61 to 0.73 F1 against Fields of The World boundaries. The ledger may run low: 0.47 million m³ per field in Al Jawf, against 1.1 in the literature. The 2026 season was mapped before the ban took effect. The dashboard shows regional totals only.</p>
+              <ul class="tags"><li>Earth Engine</li><li>HLS</li><li>LightGBM</li><li>AlphaEarth</li><li>OpenET</li><li>Sentinel-1</li></ul>
+              <div class="links">
+                <a class="btn btn-primary btn-sm" href="https://muhammadshahidusman.github.io/Desert_Fodder_Water_Ledger/" target="_blank" rel="noopener">Dashboard ↗</a>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/Muhammadshahidusman/Desert_Fodder_Water_Ledger/blob/main/docs/writeup.md" target="_blank" rel="noopener">Write-up</a>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/Muhammadshahidusman/Desert_Fodder_Water_Ledger" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+
           <article class="proj proj-lead reveal" id="p-kinara">
             <a class="proj-media" href="https://muhammadshahidusman.github.io/kinara/" target="_blank" rel="noopener">
               <img src="assets/img/kinara-floodplain-map.webp" width="720" height="1070" loading="lazy" alt="Two Kinara exposure maps. Top: the Ravi floodplain through Lahore, with the river and the August 2025 flood extent in blue and 200 m cells of estimated buildings coloured from pale yellow (built by 2016) to dark brown (first seen 2023). Bottom: a close-up of Kanjra and Chung, where dense clusters of recently built cells sit inside the floodplain">
@@ -492,7 +455,6 @@
     <section id="maps" class="section section-maps">
       <div class="wrap">
         <div class="section-head">
-          <p class="kicker">Map gallery</p>
           <h2>Maps for clients, governments and research</h2>
           <p>19 maps from 13 projects, from village tree counts in Chitral to division-wide flood risk models. Click any map to open it larger.</p>
         </div>
@@ -681,7 +643,6 @@
     <section id="experience" class="section section-alt">
       <div class="wrap">
         <div class="section-head">
-          <p class="kicker">Experience</p>
           <h2>Experience &amp; education</h2>
           <p>From police hotspot analysis to ADB-funded spatial decision support systems.</p>
         </div>
@@ -761,7 +722,6 @@
     <section id="skills" class="section">
       <div class="wrap">
         <div class="section-head">
-          <p class="kicker">Skills</p>
           <h2>Toolkit by role</h2>
           <p>Tools I have used in shipped projects, grouped the way job descriptions list them.</p>
         </div>
@@ -799,7 +759,6 @@
     <section id="contact" class="section contact">
       <img class="contact-map" src="assets/img/hero-ravi-dark.webp" width="1920" height="977" alt="" aria-hidden="true" loading="lazy">
       <div class="wrap contact-inner reveal">
-        <p class="kicker">Hiring or have a project?</p>
         <h2>Let's talk about your GIS role or project</h2>
         <p>Open to full-time roles in GeoAI, remote sensing, GIS development, GIS analysis and geospatial data science, and to freelance projects in any of these areas. Email is the fastest way to reach me.</p>
         <div class="contact-links">
